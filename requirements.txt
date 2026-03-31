@@ -1,0 +1,6 @@
+uvicorn
+fastapi
+sqlalchemy
+pydantic
+pydantic-settings
+google-genai
