@@ -108,6 +108,22 @@
 
 
 
+
+## 项目截图
+
+### 问答接口（grounded）
+![ask grounded](./assets/ask-grounded.png)
+
+### 问答接口（no_evidence）
+![ask no evidence](./assets/ask-no-evidence.png)
+
+### 日志统计
+![logs stats](./assets/logs-stats.png)
+
+
+
+
+
 ## 测试示例
 
 可以先上传一个测试文档，再提下面这些问题：
