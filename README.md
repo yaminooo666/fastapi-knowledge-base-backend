@@ -163,6 +163,8 @@
 ## 本地运行
 
 ### 1. 安装依赖
+
+```bash
 pip install -r requirements.txt
 
 ### 2. 配置 .env
@@ -174,4 +176,6 @@ CHUNK_OVERLAP=100
 
 ### 3. 启动项目
 python -m uvicorn main:app --reload
+
+```
 
