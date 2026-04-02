@@ -161,16 +161,17 @@
 
 
 ## 本地运行
-1. 安装依赖
-pip install fastapi uvicorn sqlalchemy pydantic pydantic-settings python-multipart google-genai
 
-2. 配置 .env
+### 1. 安装依赖
+pip install -r requirements.txt
+
+### 2. 配置 .env
 DATABASE_URL=sqlite:///./test.db
 GEMINI_API_KEY=your_api_key
 RETRIEVAL_SCORE_THRESHOLD=0.72
 CHUNK_SIZE=500
 CHUNK_OVERLAP=100
 
-3. 启动项目
+### 3. 启动项目
 python -m uvicorn main:app --reload
 

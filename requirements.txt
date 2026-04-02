@@ -3,4 +3,5 @@ fastapi
 sqlalchemy
 pydantic
 pydantic-settings
+python-multipart
 google-genai
