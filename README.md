@@ -166,6 +166,7 @@
 
 ```bash
 pip install -r requirements.txt
+```
 
 ### 2. 配置 .env
 DATABASE_URL=sqlite:///./test.db
@@ -175,7 +176,8 @@ CHUNK_SIZE=500
 CHUNK_OVERLAP=100
 
 ### 3. 启动项目
-python -m uvicorn main:app --reload
 
+```bash
+python -m uvicorn main:app --reload
 ```
 
